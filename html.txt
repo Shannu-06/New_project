@@ -1,0 +1,5 @@
+In this frontend we do
+-html
+-css
+-javascript
+-react js
